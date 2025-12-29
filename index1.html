@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>TP2 JavaScript</title>
+  </head>
+  <body>
+    <section id="first-section">
+      <div class="container-first-section">
+        <div class="h1"><h1>Welcome to TP2 of JavaScript</h1></div>
+        <div class="div-buttons">
+          <div class="ligne-buttons">
+            <div>
+              <a href="#exercice1"><button>Exercice 1</button></a>
+            </div>
+            <div>
+              <a href="#exercice2"><button>Exercice 2</button></a>
+            </div>
+            <div>
+              <a href="#exercice3"><button>Exercice 3</button></a>
+            </div>
+            <div>
+              <a href="#exercice4"><button>Exercice 4</button></a>
+            </div>
+            <div>
+              <a href="#exercice5"><button>Exercice 5</button></a>
+            </div>
+            <div>
+              <a href="#exercice6"><button>Exercice 6</button></a>
+            </div>
+            <div>
+              <a href="#exercice7"><button>Exercice 7</button></a>
+            </div>
+          </div>
+          <div class="ligne-buttons">
+            <div>
+              <a href="#exercice8"><button>Exercice 8</button></a>
+            </div>
+            <div>
+              <a href="#exercice9"><button>Exercice 9</button></a>
+            </div>
+            <div>
+              <a href="#exercice10"><button>Exercice 10</button></a>
+            </div>
+            <div>
+              <a href="#exercice11"><button>Exercice 11</button></a>
+            </div>
+            <div>
+              <a href="#exercice12"><button>Exercice 12</button></a>
+            </div>
+          </div>
+          <div class="ligne-buttons">
+            <div>
+              <a href="#exercice13"><button>Exercice 13</button></a>
+            </div>
+            <div>
+              <a href="#exercice14"><button>Exercice 14</button></a>
+            </div>
+            <div>
+              <a href="#exercice15"><button>Exercice 15</button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="exercice1">
+      <h2>Exercice 1</h2>
+      <p>
+        Changer de style au clic : Créer un bouton qui change la couleur de fond
+        d'une div en cliquant dessus.
+      </p>
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <div id="changeColorDiv"></div>
+        <button id="changeColorBtn">Click me to change color</button>
+      </div>
+    </section>
+
+    <section id="exercice2">
+      <h2>Exercice 2</h2>
+      <p>
+        Afficher/Masquer le texte : Ajouter un bouton qui masque et affiche un
+        paragraphe de texte en cliquant dessus.
+      </p>
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <div id="appearingText">I'm the text that should appear</div>
+        <button id="maskBtn">Mask</button>
+      </div>
+    </section>
+
+    <section id="exercice3">
+      <h2>Exercice 3</h2>
+      <p>
+        Formulaire de validation : Créer un formulaire avec des champs de texte
+        (nom, email) et un bouton "Soumettre".
+      </p>
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <form id="form1">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="enter your name" />
+          <label for="email">Email</label>
+          <input type="text" id="email" placeholder="enter your email" />
+          <button id="submitBtn1">Soumettre</button>
+        </form>
+        <label id="msgForm1"></label>
+      </div>
+    </section>
+
+    <section id="exercice4">
+      <h2>Exercice 4</h2>
+      <p>
+        1. Créer une interface avec deux champs de saisie pour les nombres et
+        des boutons pour les opérations (+, -, *, /).
+      </p>
+      <div
+        style="
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 10px;
+        "
+      >
+        <label for="nb1">Number1:</label>
+        <input type="number" id="nb1" />
+        <label for="nb2">Number2:</label>
+        <input type="number" id="nb2" />
+        <select name="operation" id="operation">
+          <option value="addition">addition</option>
+          <option value="soustraction">soustraction</option>
+          <option value="multiplication">multiplication</option>
+          <option value="division">division</option>
+        </select>
+        <button id="operer">Operer</button>
+      </div>
+      <div style="display: flex; justify-content: center; align-items: center">
+        <label style="font-weight: 700; font-size: 3em" id="result"></label>
+      </div>
+    </section>
+    <p>2. Créer une calculatrice ci-dessous :</p>
+    <section
+      id="exercice5"
+      style="display: flex; justify-content: center; align-items: center"
+    >
+      <div class="calculatrice">
+        <div class="editText">
+          <label id="textText" style="font-size: 0.8em">0</label>
+          <label id="editText" style="font-size: 1em">0</label>
+        </div>
+        <div class="ligne">
+          <button id="mod">%</button>
+          <button id="btnAC">AC</button>
+          <button id="btnC">C</button>
+          <button id="div">/</button>
+        </div>
+        <div class="ligne">
+          <button id="btn7">7</button>
+          <button id="btn8">8</button>
+          <button id="btn9">9</button>
+          <button id="mul">x</button>
+        </div>
+        <div class="ligne">
+          <button id="btn4">4</button>
+          <button id="btn5">5</button>
+          <button id="btn6">6</button>
+          <button id="sub">-</button>
+        </div>
+        <div class="ligne">
+          <button id="btn1">1</button>
+          <button id="btn2">2</button>
+          <button id="btn3">3</button>
+          <button id="btnAddition">+</button>
+        </div>
+        <div class="ligne">
+          <button id="del">DEL</button>
+          <button id="virgule">.</button>
+          <button id="btn0">0</button>
+          <button id="equal">=</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="exercice6">
+      <h2>Exercice 6</h2>
+      <p>
+        Créer une petite galerie d'images et utiliser JavaScript pour naviguer
+        entre les images avec des boutons "Suivant" et "Précédent".
+      </p>
+      <div style="display: flex; align-items: center; justify-content: center">
+        <button id="previous" class="carousel-buttons">Previous</button>
+        <img
+          id="image"
+          src="carousel/img1.png"
+          alt="carousel"
+          width="300"
+          style="margin: 0 20px"
+        />
+        <button id="next" class="carousel-buttons">Next</button>
+      </div>
+    </section>
+
+    <section id="exercice7">
+      <h2>Exercice 7</h2>
+      <p>
+        Menu déroulant animé : Créer un menu déroulant en utilisant JavaScript.
+      </p>
+      <div class="dropdown">
+        <button onclick="toggleMenu()" class="dropbtn">Mon Menu ▼</button>
+        <div id="myDropdown" class="dropdown-content">
+          <a href="#option1">Option 1</a>
+          <a href="#option2">Option 2</a>
+          <a href="#option3">Option 3</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="exercie8">
+      <h2>Exercice 8</h2>
+      <p>
+        Timer en temps réel : Utiliser setInterval pour créer un chronomètre.
+      </p>
+      <div id="chrono" class="timer-card">Temps écoulé : 0 secondes</div>
+    </section>
+
+    <section id="exercice9">
+      <h2>Exercice 9</h2>
+      <p>
+        Événements de souris : Créer une div qui change de couleur lorsque
+        l'utilisateur passe la souris dessus.
+      </p>
+      <div id="maBoite" class="boite-mouse">Passez la souris ici</div>
+    </section>
+
+    <section id="exercice10">
+      <h2>Exercice 9</h2>
+      <p>
+        To-do list interactive : Créer une liste de tâches avec un champ de
+        saisie pour ajouter une tâche, et des boutons pour marquer chaque tâche
+        comme faite ou la supprimer. Utiliser JavaScript pour gérer l’ajout et
+        la suppression d’éléments
+      </p>
+      <div class="container-todo">
+        <h2>Ma To-Do List</h2>
+        <div class="input-group">
+          <input type="text" id="tacheInput" placeholder="Nouvelle tâche..." />
+          <button onclick="ajouterTache()" class="btn-add-task">Ajouter</button>
+        </div>
+        <ul id="maListe"></ul>
+      </div>
+    </section>
+
+    <section id="exercice11">
+      <h2>Exercice 10</h2>
+      <p>
+        Modal de notification : Créer une modale (boîte de dialogue) avec HTML
+        et CSS. Utiliser JavaScript pour afficher la modale lorsque
+        l’utilisateur clique sur un bouton "Ouvrir" et pour la fermer en
+        cliquant sur un bouton "Fermer" dans la modale.
+      </p>
+      <button id="btnOuvrir" class="btn-primary">Ouvrir la Modale</button>
+      <div id="maModale" class="modal-overlay">
+        <div class="modal-content">
+          <span class="close-cross">&times;</span>
+          <h2>Message Important</h2>
+          <p>Ceci est une boîte de dialogue modale personnalisée.</p>
+          <p>
+            Tu peux la fermer en cliquant sur la croix ou le bouton ci-dessous.
+          </p>
+          <button id="btnFermer" class="btn-danger">Fermer</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="exercice12">
+      <h2>Exercice 11</h2>
+      <p>
+        . Filtrage de tableau : Créer une liste de produits ou d'articles et
+        utiliser un champ de recherche pour filtrer les éléments en fonction des
+        caractères tapés.
+      </p>
+      <div class="container-search">
+        <h2>Liste de Produits</h2>
+        <input
+          type="text"
+          id="barreRecherche"
+          placeholder="Rechercher un produit..."
+        />
+        <ul id="listeProduits">
+          <li>Ordinateur Portable</li>
+          <li>Smartphone</li>
+          <li>Casque Audio</li>
+          <li>Écran LED</li>
+          <li>Clavier Mécanique</li>
+          <li>Souris Sans Fil</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="exercice13">
+      <h2>Exercice 12</h2>
+      <p>
+        . Responsive avec JavaScript : Modifier dynamiquement le layout d’une
+        page (ex. : ajouter ou masquer des éléments) en fonction de la largeur
+        de l'écran. Utiliser JavaScript pour écouter l'événement resize et
+        adapter le contenu.
+      </p>
+
+      <div id="monConteneur" class="container-responsive">
+        <div class="boite-responsive">Boîte 1</div>
+        <div class="boite-responsive">Boîte 2</div>
+        <div class="boite-responsive">Boîte 3</div>
+        <div class="boite-responsive">Boîte 4</div>
+      </div>
+    </section>
+
+    <section id="exercice14">
+      <h2>Exercice 13</h2>
+      <p>
+        Animation de barre de progression : Créer une barre de progression qui
+        se remplit progressivement lorsqu'on clique sur un bouton. Utiliser
+        JavaScript pour gérer l’animation et mettre à jour la barre.
+      </p>
+      <div class="container-progress">
+        <h2>Barre de Progression</h2>
+        <div id="monConteneurBarre">
+          <div id="maBarre">0%</div>
+        </div>
+        <br />
+        <button onclick="bougerBarre()" class="btn-action">
+          Démarrer la Progression
+        </button>
+      </div>
+    </section>
+
+    <section id="exercice15">
+      <h2>Exercice 14</h2>
+      <p>
+        Drag and Drop : Implémenter un petit exemple de glisser-déposer,
+        permettant à l'utilisateur de déplacer des éléments d’une div vers une
+        autre.
+      </p>
+      <div class="containerEx14">
+        <div
+          class="box-containerEx14"
+          id="zone1"
+          ondrop="deposer(event)"
+          ondragover="autoriserDepot(event)"
+        >
+          <h3>À déplacer</h3>
+          <div
+            id="element1"
+            class="draggable-item"
+            draggable="true"
+            ondragstart="commencerGlisser(event)"
+          >
+            Élément 1
+          </div>
+          <div
+            id="element2"
+            class="draggable-item"
+            draggable="true"
+            ondragstart="commencerGlisser(event)"
+          >
+            Élément 2
+          </div>
+          <div
+            id="element3"
+            class="draggable-item"
+            draggable="true"
+            ondragstart="commencerGlisser(event)"
+          >
+            Élément 3
+          </div>
+        </div>
+        <div
+          class="box-containerEx14 zone-depot"
+          id="zone2"
+          ondrop="deposer(event)"
+          ondragover="autoriserDepot(event)"
+        >
+          <h3>Déposer ici</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="exercice16">
+      <h2>Exercice 15</h2>
+      <p>
+        Thème clair/sombre : Ajouter un bouton pour basculer entre un thème
+        clair et un thème sombre pour la page. Utiliser JavaScript pour gérer le
+        changement de classes et mémoriser la préférence de l’utilisateur dans
+        le localStorage.
+      </p>
+      <div class="theme-toggle-container">
+        <h3>Thème Clair/Sombre</h3>
+        <p>
+          Cliquez sur le bouton pour basculer entre le mode clair et le mode
+          sombre.
+          <br />
+        </p>
+        <button id="themeToggle" class="theme-toggle-btn">
+          <span id="themeIcon">🌙</span>
+          <span id="themeText">Mode Sombre</span>
+        </button>
+
+        <div class="theme-demo-area">
+          <h4>Zone de démonstration</h4>
+          <p>Ce texte change de couleur avec le thème.</p>
+          <p>Le fond de cette section s'adapte également.</p>
+        </div>
+      </div>
+    </section>
+
+    <script src="script1.js"></script>
+  </body>
+</html>

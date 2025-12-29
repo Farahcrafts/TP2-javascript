@@ -1,0 +1,615 @@
+body {
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* STYLES GÉNÉRAUX DES BOUTONS */
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  color: #000; /* TEXTE NOIR PAR DÉFAUT */
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ========== EXERCICE 1 - FIRST SECTION ========== */
+#first-section {
+  background-color: rgb(255, 227, 231);
+}
+
+.container-first-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 3.5em;
+  color: palevioletred;
+}
+
+.ligne-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.div-buttons button {
+  background-color: pink;
+  margin: 1em;
+  padding: 1em 2em;
+  border: 1px solid #000;
+  border-radius: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+/* ========== EXERCICE 1 - CHANGE COLOR ========== */
+#changeColorDiv {
+  width: 10em;
+  height: 10em;
+  background-color: pink;
+}
+
+#changeColorBtn {
+  background-color: #ffe6ea;
+  border: 1px solid #000;
+  border-radius: 1em;
+  padding: 0.5em 2em;
+  margin-top: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+/* ========== EXERCICE 2 - MASK ========== */
+#appearingText {
+  font-weight: 700;
+}
+
+#maskBtn {
+  background-color: #ffe6ea;
+  border: 1px solid #000;
+  border-radius: 1em;
+  padding: 0.5em 2em;
+  margin-top: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+/* ========== EXERCICE 3 - FORM ========== */
+#form1 button {
+  background-color: #ffe6ea;
+  border: 1px solid #000;
+  border-radius: 1em;
+  padding: 0.5em 2em;
+  margin-top: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+#form1 input {
+  margin: 0.5em;
+  padding: 0.5em;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* ========== EXERCICE 4 - CALCULATOR SIMPLE ========== */
+#operer {
+  background-color: #ffe6ea;
+  border: 1px solid #000;
+  border-radius: 1em;
+  padding: 0.5em 2em;
+  margin-left: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+#nb1,
+#nb2 {
+  margin: 0 0.5em;
+  padding: 0.5em;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* ========== EXERCICE 5 - CALCULATRICE ========== */
+.calculatrice {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 2em;
+  margin-bottom: 2em;
+  background-color: rgb(255, 240, 243);
+  border: 1px solid #000;
+  padding: 1em;
+  border-radius: 1em;
+}
+
+.editText {
+  background-color: azure;
+  width: 92%;
+  height: 3em;
+  border-radius: 0.5em;
+  margin-bottom: 0.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: center;
+  padding: 0.3em;
+  row-gap: 0.4em;
+  border: 1px solid #000;
+}
+
+.ligne {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+
+.ligne button {
+  background-color: pink;
+  padding: 0.5em 1em;
+  border-radius: 0.5em;
+  border: 1px solid #000;
+  margin: 0.2em;
+  flex: 1;
+  color: #000; /* TEXTE NOIR */
+}
+
+.ligne button:active {
+  background-color: rgb(221, 127, 143);
+  color: white;
+}
+
+.ligne img {
+  width: 12px;
+}
+
+/* ========== EXERCICE 6 - CAROUSEL ========== */
+.carousel-buttons {
+  background-color: pink;
+  padding: 0.5em 1em;
+  border-radius: 1em;
+  border: 1px solid #000;
+  margin: 1em;
+  color: #000; /* TEXTE NOIR */
+}
+
+/* ========== EXERCICE 7 - DROPDOWN ========== */
+.dropbtn {
+  background-color: pink;
+  color: #000;
+  padding: 1em;
+  border: none;
+  cursor: pointer;
+  border-radius: 1em;
+}
+
+.dropbtn:hover,
+.dropbtn:focus {
+  background-color: pink;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 4px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.show {
+  display: block;
+}
+
+/* ========== EXERCICE 8 - TIMER ========== */
+.timer-card {
+  background-color: white;
+  padding: 15px 30px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  font-size: 1em;
+  color: #333;
+}
+
+/* ========== EXERCICE 9 - MOUSE EVENTS ========== */
+.boite-mouse {
+  width: 200px;
+  height: 200px;
+  background-color: pink;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 20px auto;
+}
+
+/* ========== EXERCICE 10 - TODO LIST ========== */
+.container-todo {
+  background-color: white;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.btn-add-task {
+  padding: 8px 12px;
+  background-color: pink;
+  color: #000; /* TEXTE NOIR */
+  border: none;
+  border-radius: 4px;
+}
+
+.btn-add-task:hover {
+  background-color: palevioletred;
+}
+
+#maListe {
+  list-style-type: none;
+  padding: 0;
+}
+
+#maListe li {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#maListe li.checked {
+  text-decoration: line-through;
+  color: #888;
+  background-color: #f9f9f9;
+}
+
+.btn-delete {
+  background-color: palevioletred;
+  color: #000; /* TEXTE NOIR */
+  margin-left: 10px;
+  font-size: 12px;
+}
+
+.btn-delete:hover {
+  background-color: rgb(165, 36, 79);
+}
+
+/* ========== EXERCICE 11 - MODAL ========== */
+.btn-primary {
+  background-color: palevioletred;
+  padding: 10px 20px;
+  color: #000; /* TEXTE NOIR */
+  font-size: 16px;
+}
+
+.btn-danger {
+  background-color: palevioletred;
+  color: #000; /* TEXTE NOIR */
+  margin-top: 15px;
+  padding: 10px 20px;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 8px;
+  width: 50%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: apparition 0.4s;
+}
+
+.close-cross {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-cross:hover {
+  color: black;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== EXERCICE 11 - SEARCH LIST ========== */
+.container-search {
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#barreRecherche {
+  width: 100%;
+  padding: 12px 20px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+#listeProduits {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #ddd;
+}
+
+#listeProduits li {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  background-color: #f6f6f6;
+  display: block;
+}
+
+#listeProduits li:last-child {
+  border-bottom: none;
+}
+
+#listeProduits li:hover {
+  background-color: #eee;
+}
+
+/* ========== EXERCICE 12 - RESPONSIVE ========== */
+.boite-responsive {
+  background-color: pink;
+  color: black;
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 5px;
+  border-width: 1px;
+  border-style: solid;
+  margin-bottom: 10px;
+}
+
+.mode-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mode-desktop {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* ========== EXERCICE 13 - PROGRESS BAR ========== */
+.container-progress {
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#monConteneurBarre {
+  width: 100%;
+  background-color: #f1f1f1;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+#maBarre {
+  width: 1%;
+  height: 30px;
+  background-color: pink;
+  text-align: center;
+  line-height: 30px;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px 0 0 5px;
+}
+
+.btn-action {
+  background-color: palevioletred;
+  color: white; /* TEXTE NOIR */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.btn-action:hover {
+  background-color: pink;
+}
+
+/* ========== EXERCICE 14 - DRAG AND DROP ========== */
+.containerEx14 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.box-containerEx14 {
+  width: 200px;
+  min-height: 250px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.zone-depot {
+  background-color: #f9f9f9;
+  border: 2px dashed #bbb;
+}
+
+.draggable-item {
+  background-color: pink;
+  color: #000; /* TEXTE NOIR */
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 4px;
+  cursor: grab;
+  width: 80%;
+  text-align: center;
+}
+
+.draggable-item:active {
+  cursor: grabbing;
+}
+
+/* ========== EXERCICE 16 - THEME TOGGLE ========== */
+#exercice16 {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle-container {
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn {
+  background-color: #333;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  background-color: #555;
+  transform: scale(1.05);
+}
+
+.theme-demo-area {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 2px dashed #ddd;
+  transition: all 0.3s ease;
+}
+
+.theme-demo-area h4 {
+  margin-top: 0;
+}
+
+/* Mode sombre appliqué UNIQUEMENT à la section #exercice16 */
+#exercice16.dark-theme {
+  background-color: #1a1a1a;
+  color: #f4f4f4;
+}
+
+#exercice16.dark-theme .theme-toggle-container {
+  background-color: #2d2d2d;
+  color: #f4f4f4;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+#exercice16.dark-theme .theme-toggle-btn {
+  background-color: #ffd700;
+  color: #1a1a1a;
+}
+
+#exercice16.dark-theme .theme-toggle-btn:hover {
+  background-color: #ffed4e;
+}
+
+#exercice16.dark-theme .theme-demo-area {
+  background-color: #3a3a3a;
+  border-color: #555;
+  color: #f4f4f4;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
